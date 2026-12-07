@@ -1,0 +1,98 @@
+{
+  "started": "2026-12-06 20:40:21",
+  "steps": [
+    {
+      "step": "ingest_checksum",
+      "file": "renttherunway_final_data.json",
+      "matches": true
+    },
+    {
+      "step": "ingest_checksum",
+      "file": "modcloth_final_data.json",
+      "matches": true
+    },
+    {
+      "step": "rtr_loaded",
+      "rows": 192544,
+      "styles": 5850,
+      "first": "2010-11-03",
+      "last": "2018-01-08"
+    },
+    {
+      "step": "rtr_quarantine",
+      "in_scope": 119232,
+      "quarantined": 3845,
+      "usable": 115387,
+      "by_reason": {
+        "staff_written": 2602,
+        "text_under_3_words": 1049,
+        "exact_duplicate": 136,
+        "repeat_renter_and_style": 63
+      }
+    },
+    {
+      "step": "rtr_repairs",
+      "ages_blanked_all_years": 158,
+      "ages_blanked_in_scope": 102,
+      "categories_fixed": 22
+    },
+    {
+      "step": "usual_size",
+      "reviews_with_usual_size": 80680,
+      "share": 0.6992
+    },
+    {
+      "step": "keyword_flag",
+      "flagged": 7420,
+      "of_usable": 115387
+    },
+    {
+      "step": "style_notes",
+      "styles": 1894,
+      "base_small": 0.1426,
+      "base_large": 0.1276,
+      "no note": 1304,
+      "runs small": 320,
+      "runs large": 270,
+      "status_no note": 1304,
+      "status_publish": 377,
+      "status_hold: unstable": 186,
+      "status_hold: sizes disagree": 27
+    },
+    {
+      "step": "band_notes",
+      "rows": 1247,
+      "published": 213,
+      "band_notes_that_overall_note_hides": 15,
+      "by_band": {
+        "0 to 8": 7,
+        "17 to 24": 5,
+        "25 to 58": 2,
+        "9 to 16": 1
+      }
+    },
+    {
+      "step": "modcloth",
+      "rows": 82790,
+      "user_names_dropped": 82790,
+      "quarantined": 382,
+      "styles_with_20": 312,
+      "note_no note": 201,
+      "note_runs large": 65,
+      "note_runs small": 46,
+      "published": 68,
+      "size_checkable": 111,
+      "size_agrees": 88
+    },
+    {
+      "step": "write_outputs",
+      "review_evidence": 115387,
+      "style_notes": 1894,
+      "band_notes": 1247,
+      "modcloth_notes": 312,
+      "quarantine": 4227
+    }
+  ],
+  "failures": [],
+  "finished": "2026-12-06 20:40:53"
+}

@@ -1,0 +1,95 @@
+{
+  "started": "2026-12-04 00:51:02",
+  "steps": [
+    {
+      "step": "ingest_checksum",
+      "sha256": "015dd071b6752f44c515ce235242753cce1043d40c2c6e965b24ae768734e7d6",
+      "matches_expected": true
+    },
+    {
+      "step": "ingest_load",
+      "rows": 192544,
+      "columns": 15,
+      "missing_columns": []
+    },
+    {
+      "step": "subset",
+      "rule": "review year == 2017",
+      "rows": 67871
+    },
+    {
+      "step": "validate",
+      "checked": 67871,
+      "quarantined": 2337,
+      "by_reason": {
+        "staff_written": 1598,
+        "text_under_3_words": 666,
+        "exact_duplicate": 73,
+        "repeat_user_item": 4
+      }
+    },
+    {
+      "step": "blank_implausible_age",
+      "blanked": 60,
+      "rule": "age under 15 or over 90"
+    },
+    {
+      "step": "fix_categories",
+      "changed": 9
+    },
+    {
+      "step": "normalize",
+      "height_parsed": 67601,
+      "weight_parsed": 58309,
+      "bust_parsed": 61950
+    },
+    {
+      "step": "label_vs_text",
+      "usable": 65534,
+      "text_says_something": 20506,
+      "opposite_direction": 352,
+      "tagged_fit_but_text_says_off": 3782
+    },
+    {
+      "step": "decide_notes",
+      "styles_with_enough_reviews": 913,
+      "runs_small": 167,
+      "runs_large": 101,
+      "stable_80pct": 171,
+      "notes_checkable_by_size": 268,
+      "notes_agreeing_with_size": 241,
+      "notes_changed_if_staff_reviews_kept": 34,
+      "base_small": 0.1464,
+      "base_large": 0.1254
+    },
+    {
+      "step": "write_outputs",
+      "curated_rows": 65534,
+      "quarantined_rows": 2337,
+      "dropped_fields": "review_text, review_summary, user_id, raw age (kept as checked number)"
+    },
+    {
+      "step": "equity_removed_by_size",
+      "table": {
+        "0 to 8": {
+          "rows": 30510,
+          "share_removed": 0.0376
+        },
+        "9 to 16": {
+          "rows": 21686,
+          "share_removed": 0.0299
+        },
+        "17 to 24": {
+          "rows": 11679,
+          "share_removed": 0.0344
+        },
+        "25 to 58": {
+          "rows": 3996,
+          "share_removed": 0.035
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "finished": "2026-12-04 00:51:49"
+}

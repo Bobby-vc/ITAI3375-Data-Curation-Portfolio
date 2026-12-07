@@ -1,0 +1,101 @@
+id,set,row_in_file,fit_tag,keyword_rule,verdict,note
+A01,A,61463,fit,small,false_flag,sized up for a personal reason (postpartum); says true to size
+A02,A,192361,fit,small,staff_written,"RTR Team Review boilerplate: true to size, size up for backup"
+A03,A,171798,fit,small,real_problem,summary says too tight; tagged fit
+A04,A,50307,fit,small,false_flag,sized up on purpose for layering
+A05,A,74920,fit,small,false_flag,quoting other reviews; wore usual size
+A06,A,98235,fit,small,ambiguous,great fit overall; size up advice only for a bigger ribcage
+A07,A,32451,fit,small,false_flag,says it was not too tight (negation missed)
+A08,A,36251,fit,large,false_flag,"about length options, not size"
+A09,A,61020,fit,small,ambiguous,chest too tight and waist too baggy at once
+A10,A,28561,fit,small,staff_written,stylist boilerplate: size up for backup
+A11,A,182919,fit,small,false_flag,"true to size; ""wasn't too tight"" (negation missed)"
+A12,A,23997,fit,small,real_problem,"a little snug, go up a size; tagged fit"
+A13,A,151757,fit,large,staff_written,RTR Team Review: true to size but baggy
+A14,A,185486,fit,large,ambiguous,"one size too tight at shoulders, next too big in chest"
+A15,A,145920,fit,large,false_flag,size worn fit; only the backup was loose
+A16,A,10410,fit,small,false_flag,"""not too tight"" (negation missed)"
+A17,A,125609,small,large,real_problem,text says runs big and she sized down; tagged small (opposite)
+A18,A,9287,fit,large,ambiguous,"smaller size a little tight, bigger size too big in bust"
+A19,A,39549,fit,large,meaning_gap,wore a size down from usual and it fit; tag fit hides that the style runs large
+A20,A,48421,fit,small,ambiguous,small in chest only; advice for large chests
+A21,A,102081,fit,small,real_problem,"runs a tad small, could not zip; tagged fit"
+A22,A,35569,fit,small,meaning_gap,says runs a bit small but the size fit her petite frame
+A23,A,165321,fit,small,ambiguous,top tight; advice only for larger chests
+A24,A,15376,fit,small,false_flag,"""too tight"" refers to her bra, not the dress"
+A25,A,75582,large,small,false_flag,tag large is right; rule caught a different dress being too small
+A26,A,30772,fit,large,staff_written,"stylist boilerplate: true to size, size down if you want it fitted"
+A27,A,23956,fit,small,false_flag,true to size; wanted a looser look
+A28,A,158765,fit,small,false_flag,both sizes fit; chose the bigger one for comfort
+A29,A,11224,fit,small,ambiguous,boning a little tight; could have sized up
+A30,A,171591,small,large,false_flag,tag small is right; text says runs fairly small
+A31,A,45969,fit,small,staff_written,stylist boilerplate
+A32,A,134890,fit,small,ambiguous,ordered a size up; problem was sleeve length and body length
+A33,A,98696,fit,small,false_flag,sized up for pregnancy
+A34,A,185356,fit,small,false_flag,"true to size; ""too small"" was about other reviewers"
+A35,A,163417,fit,small,staff_written,stylist boilerplate
+A36,A,8222,fit,small,staff_written,RTR Team Review boilerplate
+A37,A,11884,fit,small,staff_written,stylist boilerplate
+A38,A,180461,fit,large,ambiguous,"top too loose, bottom fit"
+A39,A,161589,fit,small,false_flag,"""not too tight"" (negation missed)"
+A40,A,124484,fit,small,staff_written,stylist boilerplate
+A41,A,166497,fit,small,ambiguous,only too tight with shapewear under it
+A42,A,92764,fit,small,false_flag,true to size; habit of a bigger backup for length
+A43,A,42896,fit,small,meaning_gap,"tight at thighs, sized up and it fit; tag fit hides runs small"
+A44,A,106883,fit,large,false_flag,true to size; top big because of breastfeeding
+A45,A,113358,fit,large,false_flag,says definitely true to size
+A46,A,80726,fit,small,staff_written,stylist boilerplate
+A47,A,79622,fit,small,false_flag,"about bra fit, not dress size"
+A48,A,38971,fit,small,false_flag,no size problem described
+A49,A,34803,fit,small,false_flag,"tight in bust ""but not too tight"""
+A50,A,137244,fit,small,ambiguous,a little tight in the arms only
+B01,B,138819,fit,none,ok,tag matches what the renter wrote
+B02,B,56172,fit,fit,ok,tag matches what the renter wrote
+B03,B,132462,large,large,staff_written,stylist review
+B04,B,171238,fit,fit,ok,tag matches what the renter wrote
+B05,B,147337,small,small,ok,tag matches what the renter wrote
+B06,B,122364,fit,none,ok,tag matches what the renter wrote
+B07,B,122450,fit,none,ok,tag matches what the renter wrote
+B08,B,144803,fit,none,ok,tag matches what the renter wrote
+B09,B,148572,fit,none,ok,tag matches what the renter wrote
+B10,B,183410,small,none,ok,tag matches what the renter wrote
+B11,B,10782,fit,none,ok,tag matches what the renter wrote
+B12,B,116204,fit,none,staff_written,stylist review
+B13,B,110080,fit,none,ok,tag matches what the renter wrote
+B14,B,155885,fit,none,ok,tag matches what the renter wrote
+B15,B,61826,fit,none,ok,tag matches what the renter wrote
+B16,B,78864,fit,none,ok,tag matches what the renter wrote
+B17,B,128177,fit,none,ok,tag matches what the renter wrote
+B18,B,187758,fit,none,ok,tag matches what the renter wrote
+B19,B,47558,fit,none,ok,tag matches what the renter wrote
+B20,B,110896,small,small,ok,tag matches what the renter wrote
+B21,B,182195,small,small,ok,tag matches what the renter wrote
+B22,B,53572,fit,none,ok,tag matches what the renter wrote
+B23,B,180904,large,large,ok,tag matches what the renter wrote
+B24,B,53760,fit,none,ok,tag matches what the renter wrote
+B25,B,82710,fit,none,ok,tag matches what the renter wrote
+B26,B,155570,small,none,ok,tag matches what the renter wrote
+B27,B,59979,fit,none,ok,tag matches what the renter wrote
+B28,B,84978,small,small,real_problem,"tagged small but says the problem is proportions for a 5'2"" frame, not size"
+B29,B,52082,fit,none,ok,tag matches what the renter wrote
+B30,B,119764,large,large,ok,tag matches what the renter wrote
+B31,B,25319,small,none,ok,tag matches what the renter wrote
+B32,B,58807,fit,none,ok,tag matches what the renter wrote
+B33,B,12316,fit,none,ok,tag matches what the renter wrote
+B34,B,58793,fit,none,ok,tag matches what the renter wrote
+B35,B,122784,fit,none,ok,tag matches what the renter wrote
+B36,B,88968,large,large,ok,tag matches what the renter wrote
+B37,B,30446,fit,none,ok,tag matches what the renter wrote
+B38,B,138692,fit,fit,ok,tag matches what the renter wrote
+B39,B,46348,fit,none,ok,tag matches what the renter wrote
+B40,B,40518,large,fit,real_problem,tagged large but says the M fit perfectly
+B41,B,112403,small,none,ok,tag matches what the renter wrote
+B42,B,128859,small,small,ok,tag matches what the renter wrote
+B43,B,32081,fit,none,ok,tag matches what the renter wrote
+B44,B,149452,small,none,real_problem,tagged small but fit into both S and M
+B45,B,109810,fit,none,ok,tag matches what the renter wrote
+B46,B,31588,small,small,ok,tag matches what the renter wrote
+B47,B,65657,fit,none,meaning_gap,"usual size felt tight, wore next size up; tagged fit"
+B48,B,28375,fit,none,meaning_gap,"usual 8 too snug, wore 10; tagged fit"
+B49,B,91195,small,none,real_problem,"tagged small because of pregnancy, not the garment"
+B50,B,34768,fit,none,staff_written,stylist review

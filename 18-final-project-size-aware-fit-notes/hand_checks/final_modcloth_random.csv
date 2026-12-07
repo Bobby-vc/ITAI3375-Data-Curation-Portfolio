@@ -1,0 +1,31 @@
+check,source_file,source_row,fit_tag,verdict,note
+final_modcloth_random,modcloth_final_data.json,30879,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,58304,large,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,56627,fit,possible_staff,says it was bought as a ModCloth employee
+final_modcloth_random,modcloth_final_data.json,53485,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,59237,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,29374,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,22402,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,47861,large,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,64975,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,48580,small,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,68751,large,meaning_gap,"sized up on purpose, says it runs true to size, tagged large"
+final_modcloth_random,modcloth_final_data.json,45278,small,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,69322,large,ambiguous,"sized up from reviews, comfortable, only length was off"
+final_modcloth_random,modcloth_final_data.json,26839,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,51885,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,26564,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,57366,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,47212,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,24819,small,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,26700,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,71951,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,30782,small,real_problem,tagged small but only complains about the collar and stiffness
+final_modcloth_random,modcloth_final_data.json,70990,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,32240,fit,ok,tag fine; mentions breastfeeding (health detail in text)
+final_modcloth_random,modcloth_final_data.json,54973,large,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,22143,fit,ok,tag matches what the shopper wrote
+final_modcloth_random,modcloth_final_data.json,77310,large,real_problem,tagged large but the problem is leggings riding up
+final_modcloth_random,modcloth_final_data.json,64784,fit,ambiguous,poofy and did not sit right on a short frame
+final_modcloth_random,modcloth_final_data.json,67203,large,meaning_gap,"sized up from reviews and regrets it; tag large describes her choice, not the style"
+final_modcloth_random,modcloth_final_data.json,65021,fit,ok,tag matches what the shopper wrote

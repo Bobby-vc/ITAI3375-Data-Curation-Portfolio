@@ -1,0 +1,101 @@
+check,source_file,source_row,fit_tag,verdict,note,set,keyword_rule
+midterm_2017,renttherunway_final_data.json,61463,fit,false_flag,sized up for a personal reason (postpartum); says true to size,A,small
+midterm_2017,renttherunway_final_data.json,192361,fit,staff_written,"RTR Team Review boilerplate: true to size, size up for backup",A,small
+midterm_2017,renttherunway_final_data.json,171798,fit,real_problem,summary says too tight; tagged fit,A,small
+midterm_2017,renttherunway_final_data.json,50307,fit,false_flag,sized up on purpose for layering,A,small
+midterm_2017,renttherunway_final_data.json,74920,fit,false_flag,quoting other reviews; wore usual size,A,small
+midterm_2017,renttherunway_final_data.json,98235,fit,ambiguous,great fit overall; size up advice only for a bigger ribcage,A,small
+midterm_2017,renttherunway_final_data.json,32451,fit,false_flag,says it was not too tight (negation missed),A,small
+midterm_2017,renttherunway_final_data.json,36251,fit,false_flag,"about length options, not size",A,large
+midterm_2017,renttherunway_final_data.json,61020,fit,ambiguous,chest too tight and waist too baggy at once,A,small
+midterm_2017,renttherunway_final_data.json,28561,fit,staff_written,stylist boilerplate: size up for backup,A,small
+midterm_2017,renttherunway_final_data.json,182919,fit,false_flag,"true to size; ""wasn't too tight"" (negation missed)",A,small
+midterm_2017,renttherunway_final_data.json,23997,fit,real_problem,"a little snug, go up a size; tagged fit",A,small
+midterm_2017,renttherunway_final_data.json,151757,fit,staff_written,RTR Team Review: true to size but baggy,A,large
+midterm_2017,renttherunway_final_data.json,185486,fit,ambiguous,"one size too tight at shoulders, next too big in chest",A,large
+midterm_2017,renttherunway_final_data.json,145920,fit,false_flag,size worn fit; only the backup was loose,A,large
+midterm_2017,renttherunway_final_data.json,10410,fit,false_flag,"""not too tight"" (negation missed)",A,small
+midterm_2017,renttherunway_final_data.json,125609,small,real_problem,text says runs big and she sized down; tagged small (opposite),A,large
+midterm_2017,renttherunway_final_data.json,9287,fit,ambiguous,"smaller size a little tight, bigger size too big in bust",A,large
+midterm_2017,renttherunway_final_data.json,39549,fit,meaning_gap,wore a size down from usual and it fit; tag fit hides that the style runs large,A,large
+midterm_2017,renttherunway_final_data.json,48421,fit,ambiguous,small in chest only; advice for large chests,A,small
+midterm_2017,renttherunway_final_data.json,102081,fit,real_problem,"runs a tad small, could not zip; tagged fit",A,small
+midterm_2017,renttherunway_final_data.json,35569,fit,meaning_gap,says runs a bit small but the size fit her petite frame,A,small
+midterm_2017,renttherunway_final_data.json,165321,fit,ambiguous,top tight; advice only for larger chests,A,small
+midterm_2017,renttherunway_final_data.json,15376,fit,false_flag,"""too tight"" refers to her bra, not the dress",A,small
+midterm_2017,renttherunway_final_data.json,75582,large,false_flag,tag large is right; rule caught a different dress being too small,A,small
+midterm_2017,renttherunway_final_data.json,30772,fit,staff_written,"stylist boilerplate: true to size, size down if you want it fitted",A,large
+midterm_2017,renttherunway_final_data.json,23956,fit,false_flag,true to size; wanted a looser look,A,small
+midterm_2017,renttherunway_final_data.json,158765,fit,false_flag,both sizes fit; chose the bigger one for comfort,A,small
+midterm_2017,renttherunway_final_data.json,11224,fit,ambiguous,boning a little tight; could have sized up,A,small
+midterm_2017,renttherunway_final_data.json,171591,small,false_flag,tag small is right; text says runs fairly small,A,large
+midterm_2017,renttherunway_final_data.json,45969,fit,staff_written,stylist boilerplate,A,small
+midterm_2017,renttherunway_final_data.json,134890,fit,ambiguous,ordered a size up; problem was sleeve length and body length,A,small
+midterm_2017,renttherunway_final_data.json,98696,fit,false_flag,sized up for pregnancy,A,small
+midterm_2017,renttherunway_final_data.json,185356,fit,false_flag,"true to size; ""too small"" was about other reviewers",A,small
+midterm_2017,renttherunway_final_data.json,163417,fit,staff_written,stylist boilerplate,A,small
+midterm_2017,renttherunway_final_data.json,8222,fit,staff_written,RTR Team Review boilerplate,A,small
+midterm_2017,renttherunway_final_data.json,11884,fit,staff_written,stylist boilerplate,A,small
+midterm_2017,renttherunway_final_data.json,180461,fit,ambiguous,"top too loose, bottom fit",A,large
+midterm_2017,renttherunway_final_data.json,161589,fit,false_flag,"""not too tight"" (negation missed)",A,small
+midterm_2017,renttherunway_final_data.json,124484,fit,staff_written,stylist boilerplate,A,small
+midterm_2017,renttherunway_final_data.json,166497,fit,ambiguous,only too tight with shapewear under it,A,small
+midterm_2017,renttherunway_final_data.json,92764,fit,false_flag,true to size; habit of a bigger backup for length,A,small
+midterm_2017,renttherunway_final_data.json,42896,fit,meaning_gap,"tight at thighs, sized up and it fit; tag fit hides runs small",A,small
+midterm_2017,renttherunway_final_data.json,106883,fit,false_flag,true to size; top big because of breastfeeding,A,large
+midterm_2017,renttherunway_final_data.json,113358,fit,false_flag,says definitely true to size,A,large
+midterm_2017,renttherunway_final_data.json,80726,fit,staff_written,stylist boilerplate,A,small
+midterm_2017,renttherunway_final_data.json,79622,fit,false_flag,"about bra fit, not dress size",A,small
+midterm_2017,renttherunway_final_data.json,38971,fit,false_flag,no size problem described,A,small
+midterm_2017,renttherunway_final_data.json,34803,fit,false_flag,"tight in bust ""but not too tight""",A,small
+midterm_2017,renttherunway_final_data.json,137244,fit,ambiguous,a little tight in the arms only,A,small
+midterm_2017,renttherunway_final_data.json,138819,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,56172,fit,ok,tag matches what the renter wrote,B,fit
+midterm_2017,renttherunway_final_data.json,132462,large,staff_written,stylist review,B,large
+midterm_2017,renttherunway_final_data.json,171238,fit,ok,tag matches what the renter wrote,B,fit
+midterm_2017,renttherunway_final_data.json,147337,small,ok,tag matches what the renter wrote,B,small
+midterm_2017,renttherunway_final_data.json,122364,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,122450,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,144803,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,148572,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,183410,small,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,10782,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,116204,fit,staff_written,stylist review,B,none
+midterm_2017,renttherunway_final_data.json,110080,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,155885,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,61826,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,78864,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,128177,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,187758,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,47558,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,110896,small,ok,tag matches what the renter wrote,B,small
+midterm_2017,renttherunway_final_data.json,182195,small,ok,tag matches what the renter wrote,B,small
+midterm_2017,renttherunway_final_data.json,53572,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,180904,large,ok,tag matches what the renter wrote,B,large
+midterm_2017,renttherunway_final_data.json,53760,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,82710,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,155570,small,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,59979,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,84978,small,real_problem,"tagged small but says the problem is proportions for a 5'2"" frame, not size",B,small
+midterm_2017,renttherunway_final_data.json,52082,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,119764,large,ok,tag matches what the renter wrote,B,large
+midterm_2017,renttherunway_final_data.json,25319,small,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,58807,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,12316,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,58793,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,122784,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,88968,large,ok,tag matches what the renter wrote,B,large
+midterm_2017,renttherunway_final_data.json,30446,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,138692,fit,ok,tag matches what the renter wrote,B,fit
+midterm_2017,renttherunway_final_data.json,46348,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,40518,large,real_problem,tagged large but says the M fit perfectly,B,fit
+midterm_2017,renttherunway_final_data.json,112403,small,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,128859,small,ok,tag matches what the renter wrote,B,small
+midterm_2017,renttherunway_final_data.json,32081,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,149452,small,real_problem,tagged small but fit into both S and M,B,none
+midterm_2017,renttherunway_final_data.json,109810,fit,ok,tag matches what the renter wrote,B,none
+midterm_2017,renttherunway_final_data.json,31588,small,ok,tag matches what the renter wrote,B,small
+midterm_2017,renttherunway_final_data.json,65657,fit,meaning_gap,"usual size felt tight, wore next size up; tagged fit",B,none
+midterm_2017,renttherunway_final_data.json,28375,fit,meaning_gap,"usual 8 too snug, wore 10; tagged fit",B,none
+midterm_2017,renttherunway_final_data.json,91195,small,real_problem,"tagged small because of pregnancy, not the garment",B,none
+midterm_2017,renttherunway_final_data.json,34768,fit,staff_written,stylist review,B,none

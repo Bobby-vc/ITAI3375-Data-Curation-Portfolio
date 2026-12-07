@@ -1,0 +1,51 @@
+check,source_file,source_row,fit_tag,verdict,note
+final_2016_random,renttherunway_final_data.json,106054,fit,ambiguous,too big in the top and too clingy in the hips at once
+final_2016_random,renttherunway_final_data.json,126666,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,113542,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,134282,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,183193,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,50238,large,real_problem,tagged large but says everything fit perfectly
+final_2016_random,renttherunway_final_data.json,79351,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,46207,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,118442,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,167223,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,97864,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,186966,fit,personal_reason,sized up for pregnancy; tag is fine but her size vs usual is skewed
+final_2016_random,renttherunway_final_data.json,154861,large,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,36319,small,real_problem,tagged small but only mentions long straps
+final_2016_random,renttherunway_final_data.json,168998,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,38519,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,129073,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,12310,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,110784,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,109868,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,50953,fit,ambiguous,"unflattering and drapey, a style problem more than size"
+final_2016_random,renttherunway_final_data.json,68168,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,63654,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,107141,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,29013,fit,possible_staff,reads like stylist boilerplate (go one up for back up) but has no staff label
+final_2016_random,renttherunway_final_data.json,67748,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,163559,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,177329,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,21300,large,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,10656,fit,ambiguous,"one size too tight and short, the other too long"
+final_2016_random,renttherunway_final_data.json,113350,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,185354,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,103481,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,35734,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,44793,fit,ambiguous,only the arms were snug
+final_2016_random,renttherunway_final_data.json,85647,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,141917,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,156428,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,23425,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,92975,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,55971,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,77226,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,46602,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,182678,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,80134,large,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,161361,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,150694,fit,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,154728,small,ok,tag matches what the renter wrote
+final_2016_random,renttherunway_final_data.json,85623,fit,ambiguous,says the cut does not suit hourglass or pear shapes
+final_2016_random,renttherunway_final_data.json,181887,fit,ok,tag matches what the renter wrote
